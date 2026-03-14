@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "80:80"
+    volumes:
+      - ./wordpress:/var/www/html
+    restart: always
+    environment:
+      - WORDPRESS_DB_NAME=wordpress
+      - WORDPRESS_DB_USER=root
+      - WORDPRESS_DB_PASSWORD=root
+      - WORDPRESS_DB_HOST=localhost
+      - PHP_MEMORY_LIMIT=256M
+    networks:
+      - wordpress-network
+
+networks:
+  wordpress-network:
+    driver: bridge
