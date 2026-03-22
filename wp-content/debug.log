@@ -1,0 +1,84 @@
+[21-Mar-2026 13:51:18 UTC] PHP Deprecated:  Creation of dynamic property wpdb_sqlite::$field_types is deprecated in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/load.php on line 746
+[21-Mar-2026 13:51:18 UTC] PHP Warning:  Undefined property: wpdb_sqlite::$options in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 628
+[21-Mar-2026 13:51:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method wpdb_sqlite::_escape() in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/formatting.php:4467
+Stack trace:
+#0 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php(628): esc_sql(Array)
+#1 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php(1787): wp_load_alloptions()
+#2 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/load.php(943): is_blog_installed()
+#3 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-settings.php(178): wp_not_installed()
+#4 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-config.php(91): require_once('/Users/lucas/Do...')
+#5 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-load.php(50): require_once('/Users/lucas/Do...')
+#6 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-blog-header.php(13): require_once('/Users/lucas/Do...')
+#7 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/index.php(17): require('/Users/lucas/Do...')
+#8 {main}
+  thrown in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/formatting.php on line 4467
+[21-Mar-2026 13:51:18 UTC] PHP Warning:  Undefined property: wpdb_sqlite::$options in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 628
+[21-Mar-2026 13:51:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method wpdb_sqlite::_escape() in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/formatting.php:4467
+Stack trace:
+#0 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php(628): esc_sql(Array)
+#1 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php(164): wp_load_alloptions()
+#2 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/l10n.php(63): get_option('WPLANG')
+#3 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/l10n.php(166): get_locale()
+#4 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/l10n.php(954): determine_locale()
+#5 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/class-wp-fatal-error-handler.php(49): load_default_textdomain()
+#6 [internal function]: WP_Fatal_Error_Handler->handle()
+#7 {main}
+  thrown in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/formatting.php on line 4467
+[21-Mar-2026 13:51:40 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 628
+[21-Mar-2026 13:51:40 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array WHERE autoload IN ( 'yes', 'on', 'auto-on', 'auto' )
+[21-Mar-2026 13:51:40 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 631
+[21-Mar-2026 13:51:40 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array
+[21-Mar-2026 13:51:40 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php on line 1792
+[21-Mar-2026 13:51:40 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_value FROM Array WHERE option_name = 'siteurl'
+[21-Mar-2026 13:51:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined method wpdb_sqlite::tables() in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php:1818
+Stack trace:
+#0 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/load.php(943): is_blog_installed()
+#1 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-settings.php(178): wp_not_installed()
+#2 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-config.php(91): require_once('/Users/lucas/Do...')
+#3 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-load.php(50): require_once('/Users/lucas/Do...')
+#4 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-blog-header.php(13): require_once('/Users/lucas/Do...')
+#5 /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/index.php(17): require('/Users/lucas/Do...')
+#6 {main}
+  thrown in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php on line 1818
+[21-Mar-2026 13:51:40 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 628
+[21-Mar-2026 13:51:40 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array WHERE autoload IN ( 'yes', 'on', 'auto-on', 'auto' )
+[21-Mar-2026 13:51:40 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 631
+[21-Mar-2026 13:51:40 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array
+[21-Mar-2026 13:51:40 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 206
+[21-Mar-2026 13:51:40 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_value FROM Array WHERE option_name = 'WPLANG' LIMIT 1
+[21-Mar-2026 13:51:50 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 628
+[21-Mar-2026 13:51:50 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array WHERE autoload IN ( 'yes', 'on', 'auto-on', 'auto' )
+[21-Mar-2026 13:51:50 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 631
+[21-Mar-2026 13:51:50 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array
+[21-Mar-2026 13:51:50 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php on line 1792
+[21-Mar-2026 13:51:50 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_value FROM Array WHERE option_name = 'siteurl'
+[21-Mar-2026 13:51:50 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 near "DESCRIBE": syntax error - Query: DESCRIBE posts;
+[21-Mar-2026 13:51:50 UTC] PHP Deprecated:  Creation of dynamic property wpdb_sqlite::$error is deprecated in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php on line 1842
+[21-Mar-2026 13:51:56 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 628
+[21-Mar-2026 13:51:56 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array WHERE autoload IN ( 'yes', 'on', 'auto-on', 'auto' )
+[21-Mar-2026 13:51:56 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 631
+[21-Mar-2026 13:51:56 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array
+[21-Mar-2026 13:51:56 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php on line 1792
+[21-Mar-2026 13:51:56 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_value FROM Array WHERE option_name = 'siteurl'
+[21-Mar-2026 13:51:56 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 near "DESCRIBE": syntax error - Query: DESCRIBE posts;
+[21-Mar-2026 13:51:56 UTC] PHP Deprecated:  Creation of dynamic property wpdb_sqlite::$error is deprecated in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php on line 1842
+[21-Mar-2026 13:52:18 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php on line 1792
+[21-Mar-2026 13:52:18 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_value FROM Array WHERE option_name = 'siteurl'
+[21-Mar-2026 13:52:18 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 near "DESCRIBE": syntax error - Query: DESCRIBE posts;
+[21-Mar-2026 13:52:23 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php on line 1792
+[21-Mar-2026 13:52:23 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_value FROM Array WHERE option_name = 'siteurl'
+[21-Mar-2026 13:52:23 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 near "DESCRIBE": syntax error - Query: DESCRIBE posts;
+[21-Mar-2026 13:52:34 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 628
+[21-Mar-2026 13:52:34 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array WHERE autoload IN ( 'yes', 'on', 'auto-on', 'auto' )
+[21-Mar-2026 13:52:34 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 631
+[21-Mar-2026 13:52:34 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array
+[21-Mar-2026 13:52:34 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php on line 1792
+[21-Mar-2026 13:52:34 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_value FROM Array WHERE option_name = 'siteurl'
+[21-Mar-2026 13:52:34 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 near "DESCRIBE": syntax error - Query: DESCRIBE posts;
+[21-Mar-2026 13:54:31 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 628
+[21-Mar-2026 13:54:31 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array WHERE autoload IN ( 'yes', 'on', 'auto-on', 'auto' )
+[21-Mar-2026 13:54:31 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/option.php on line 631
+[21-Mar-2026 13:54:31 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_name, option_value FROM Array
+[21-Mar-2026 13:54:31 UTC] PHP Warning:  Array to string conversion in /Users/lucas/Documents/LearnWorkSpace/7002 第二期/06-worldpress/01-dogfood/wp-includes/functions.php on line 1792
+[21-Mar-2026 13:54:31 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 no such table: Array - Query: SELECT option_value FROM Array WHERE option_name = 'siteurl'
+[21-Mar-2026 13:54:31 UTC] SQLite Exception: SQLSTATE[HY000]: General error: 1 near "DESCRIBE": syntax error - Query: DESCRIBE posts;
