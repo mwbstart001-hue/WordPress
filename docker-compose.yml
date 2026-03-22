@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  wordpress:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: wordpress-sqlite
+    ports:
+      - "8080:80"
+    volumes:
+      - wordpress_data:/var/www/html/wp-content
+      - ./data:/var/www/html/data
+      - ./config/wp-config.php:/var/www/html/wp-config.php
+      - ./php/custom.ini:/usr/local/etc/php/conf.d/custom.ini
+    environment:
+      - WORDPRESS_DB_TYPE=sqlite
+      - WORDPRESS_DEBUG=1
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/wp-admin/install.php"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+volumes:
+  wordpress_data:
+    driver: local
