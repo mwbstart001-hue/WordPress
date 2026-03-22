@@ -1,0 +1,22 @@
+version: '3.8'
+
+services:
+  wordpress:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: wordpress-sqlite
+    ports:
+      - "8080:80"
+    volumes:
+      - wordpress_data:/var/www/html/wp-content
+      - sqlite_db:/var/www/html/wp-content/database
+    environment:
+      - WORDPRESS_DB_ENGINE=sqlite
+      - WORDPRESS_DB_DIR=/var/www/html/wp-content/database
+      - WORDPRESS_DB_FILE=.ht.sqlite
+    restart: unless-stopped
+
+volumes:
+  wordpress_data:
+  sqlite_db:
