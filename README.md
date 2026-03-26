@@ -1,17 +1,16 @@
 # WordPress + SQLite 部署需求文档
-
-## 1. 项目概述
-
-本项目旨在实现 WordPress 内容管理系统的本地部署，使用 SQLite 数据库替代默认的 MySQL 数据库，通过 Docker 容器化技术实现一键部署。
-
-## 2. 技术栈
-
-- **前端**：WordPress 默认主题（无需额外前端开发）
-- **后端**：PHP 8.2+
-- **数据库**：SQLite 3
-- **容器化**：Docker + Docker Compose
-
-## 3. 部署架构
+1. 项目概述
+本项目旨在实现 WordPress 内容管理系统的本地部署，使用 SQLite 数据库替代默认的 MySQL 数据库，采用 Go + Cobra 构建命令行管理工具，通过 Docker 容器化技术实现一键部署。
+2. 技术栈
+前端：WordPress 默认主题（无需额外前端开发）
+后端：PHP 8.2+
+命令行工具：Go + Cobra
+数据库：SQLite 3
+容器化：Docker + Docker Compose
+3. 部署架构
+本地部署 WordPress，使用 SQLite 替代 MySQL
+采用 Go + Cobra 实现命令行管理功能
+基于 Docker 实现容器化一键部署与运行
 
 ### 3.1 系统架构
 
